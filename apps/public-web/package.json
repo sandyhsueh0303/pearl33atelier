@@ -15,6 +15,7 @@
     "@openai/agents": "^0.18.0",
     "@pearl33atelier/shared": "workspace:*",
     "@supabase/supabase-js": "^2.93.2",
+    "@vercel/analytics": "^2.0.1",
     "gray-matter": "^4.0.3",
     "next": "^16.1.6",
     "react": "^19.0.0",

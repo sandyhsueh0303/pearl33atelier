@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import { Playfair_Display } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import Navigation from './components/Navigation'
 import Footer from './components/Footer'
@@ -108,6 +109,7 @@ export default function RootLayout({
           </main>
           <Footer />
         </CartProvider>
+        <Analytics />
       </body>
     </html>
   )
